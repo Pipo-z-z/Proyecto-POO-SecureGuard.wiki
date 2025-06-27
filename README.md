@@ -3,15 +3,15 @@
 ## Tabla de contenidos
 ## Descripción
 ### Este proyecto realiza las siguientes acciones:
-> 
-> 
-> 
-> 
-> 
+* 
+* 
+* 
+* 
+* 
 ## Instalación
 ## Autores
 ### 
-> Carlos David Ccama Cruz
-> Rodrigo Arian Guerrero Sotil
-> Johan Neira Herrera
-> Pablo David Vasquez de la Torre
+* Carlos David Ccama Cruz
+* Rodrigo Arian Guerrero Sotil
+* Johan Neira Herrera
+* Pablo David Vasquez de la Torre
